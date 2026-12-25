@@ -1,71 +1,54 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="530px" font-size="16px">
-<style>
-@font-face {
-src: local('Consolas'), local('Consolas Bold');
-font-family: 'ConsolasFallback';
-font-display: swap;
--webkit-size-adjust: 109%;
-size-adjust: 109%;
-}
-.key {fill: #953800;}
-.value {fill: #0a3069;}
-.addColor {fill: #1a7f37;}
-.delColor {fill: #cf222e;}
-.cc {fill: #c2cfde;}
-text, tspan {white-space: pre;}
-</style>
-<rect width="985px" height="530px" fill="#f6f8fa" rx="15"/>
-<text x="15" y="30" fill="#24292f" class="ascii">
-<tspan x="15" y="30"/>
-<tspan x="15" y="50"/>
-<tspan x="15" y="70"/>
-<tspan x="15" y="90"/>
-<tspan x="15" y="110"/>
-<tspan x="15" y="130">                        </tspan>
-<tspan x="15" y="150">                        </tspan>
-<tspan x="15" y="170">  ,----..    .--.--.    </tspan>
-<tspan x="15" y="190"> /   /   \  /  /    '.  </tspan>
-<tspan x="15" y="210">|   :     :|  :  /`. /  </tspan>
-<tspan x="15" y="230">.   |  ;. /;  |  |--`   </tspan>
-<tspan x="15" y="250">.   ; /--` |  :  ;_     </tspan>
-<tspan x="15" y="270">;   | ;  __ \  \    `.  </tspan>
-<tspan x="15" y="290">|   : |.' .' `----.   \ </tspan>
-<tspan x="15" y="310">.   | '_.' : __ \  \  | </tspan>
-<tspan x="15" y="330">'   ; : \  |/  /`--'  / </tspan>
-<tspan x="15" y="350">'   | '/  .'--'.     /  </tspan>
-<tspan x="15" y="370">|   :    /   `--'---'   </tspan>
-<tspan x="15" y="390"> \   \ .'               </tspan>
-<tspan x="15" y="410">  `---`                 </tspan>
-<tspan x="15" y="430"/>
-<tspan x="15" y="450"/>
-<tspan x="15" y="470"/>
-<tspan x="15" y="490"/>
-<tspan x="15" y="510"/>
-</text>
-<text x="390" y="30" fill="#24292f">
-<tspan x="390" y="30">geovani@geocode</tspan> -———————————————————————————————————-—-
-<tspan x="390" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">Ubuntu 26.04 LTS</tspan>
-<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ...................... </tspan><tspan class="value" id="age_data">22 years, 5 months, 29 days</tspan>
-<tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="value">GeoCODE Programmer</tspan>
-<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">HTML5, CSS3, JavaScript ES6+</tspan>
-<tspan x="390" y="130" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> .......................................... </tspan><tspan class="value">VSCode</tspan>
-<tspan x="390" y="150" class="cc">. </tspan>
-<tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">JavaScript</tspan>
-<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Computer</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">HTML, CSS, JSON</tspan>
-<tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> .......................................... </tspan><tspan class="value">Português</tspan>
-<tspan x="390" y="230" class="cc">. </tspan>
-<tspan x="390" y="250" class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Dev</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">PWA, SinglePage</tspan>
-<tspan x="390" y="270" class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Outros</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">Esporte, Música, Filme</tspan>
-<tspan x="390" y="310">- Contact</tspan> -————————————————————————————————————-—-
-<tspan x="390" y="330" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">geocodeprogrammer@gmail.com</tspan>
-<tspan x="390" y="350" class="cc">. </tspan><tspan class="key">Site</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">eusougeovani.vercel.app</tspan>
-<tspan x="390" y="370" class="cc">. </tspan><tspan class="key">Instagram</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">@geovanikeeper</tspan>
-<tspan x="390" y="390" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ..................................... </tspan><tspan class="value">@eusougeovani</tspan>
-<tspan x="390" y="410" class="cc">. </tspan><tspan class="key">Discord</tspan>:<tspan class="cc"> ..................................... </tspan><tspan class="value">@eusougeovani</tspan>
-<tspan x="390" y="450">- GitHub Stats</tspan> -—————————————————————————————————-—-
-<tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> ..... </tspan><tspan class="value" id="repo_data">3</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">3</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> ............. </tspan><tspan class="value" id="star_data">0</tspan>
-<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> ................... </tspan><tspan class="value" id="commit_data">115</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ......... </tspan><tspan class="value" id="follower_data">2</tspan>
-<tspan x="390" y="510" class="cc">. </tspan><tspan class="key">Lines of Code on GitHub</tspan>:<tspan class="cc" id="loc_data_dots"> ... </tspan><tspan class="value" id="loc_data">24,422</tspan> ( <tspan class="addColor" id="loc_add">41,158</tspan><tspan class="addColor">++</tspan>, <tspan id="loc_del_dots"> </tspan><tspan class="delColor" id="loc_del">16,736</tspan><tspan class="delColor">--</tspan> )
-</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="0.5" y="0.5" width="859" height="469" rx="16" fill="#ffffff" stroke="#d3dfe4"/>
+<clipPath id="c"><rect x="560" y="1" width="299" height="184" rx="15"/></clipPath><g clip-path="url(#c)" fill="none">
+<path d="M721.4 70 C723.6 50.2,758.8 45.8,772 63.4 S761.0 92,743.4 87.6 S719.2 81.0,721.4 70Z" stroke="#0f7c6c" stroke-opacity="0.68" stroke-width="1.5"/>
+<path d="M692.8 70 C697.2 30.4,767.6 21.599999999999994,794 56.8 S772.0 114,736.8 105.2 S688.4 92.0,692.8 70Z" stroke="#0f7c6c" stroke-opacity="0.61" stroke-width="1.5"/>
+<path d="M664.2 70 C670.8 10.600000000000001,776.4 -2.6000000000000085,816 50.2 S783.0 136,730.2 122.80000000000001 S657.6 103.0,664.2 70Z" stroke="#0f7c6c" stroke-opacity="0.54" stroke-width="1.5"/>
+<path d="M635.6 70 C644.4 -9.200000000000003,785.2 -26.80000000000001,838 43.6 S794.0 158,723.6 140.4 S626.8 114.0,635.6 70Z" stroke="#0f7c6c" stroke-opacity="0.47" stroke-width="1.5"/>
+<path d="M607.0 70 C618.0 -29.0,794.0 -51.000000000000014,860 37.0 S805.0 180,717.0 158.0 S596.0 125.0,607.0 70Z" stroke="#0f7c6c" stroke-opacity="0.40" stroke-width="1.5"/>
+<path d="M578.4 70 C591.6 -48.8,802.8 -75.20000000000002,882 30.4 S816.0 202,710.4 175.60000000000002 S565.2 136.0,578.4 70Z" stroke="#0f7c6c" stroke-opacity="0.33" stroke-width="1.5"/>
+<path d="M549.8 70 C565.2 -68.6,811.6 -99.4,904 23.800000000000004 S827.0 224,703.8 193.2 S534.4 147.0,549.8 70Z" stroke="#0f7c6c" stroke-opacity="0.26" stroke-width="1.5"/>
+<path d="M521.2 70 C538.8 -88.4,820.4 -123.60000000000002,926 17.200000000000003 S838.0 246,697.2 210.8 S503.6 158.0,521.2 70Z" stroke="#0f7c6c" stroke-opacity="0.19" stroke-width="1.5"/>
+<circle cx="750" cy="70" r="5" fill="#c96a00"/></g>
+<text x="36" y="68" font-size="38" fill="#132231" font-weight="700" >Geovani Santos</text>
+<text x="36" y="98" font-size="16" fill="#566778" font-weight="400" >Front-end developer building PWAs and single page apps</text>
+<text x="36" y="122" font-size="14" fill="#0f7c6c" font-weight="600" >GeoCODE, Nordeste, Brasil</text>
+<rect x="36" y="144" width="128" height="28" rx="14" fill="#f1f6f7" stroke="#d3dfe4"/>
+<text x="100.0" y="163" font-size="13" fill="#132231" font-weight="500" text-anchor="middle">JavaScript ES6+</text>
+<rect x="174" y="144" width="68" height="28" rx="14" fill="#f1f6f7" stroke="#d3dfe4"/>
+<text x="208.0" y="163" font-size="13" fill="#132231" font-weight="500" text-anchor="middle">HTML5</text>
+<rect x="252" y="144" width="60" height="28" rx="14" fill="#f1f6f7" stroke="#d3dfe4"/>
+<text x="282.0" y="163" font-size="13" fill="#132231" font-weight="500" text-anchor="middle">CSS3</text>
+<rect x="322" y="144" width="62" height="28" rx="14" fill="#f1f6f7" stroke="#d3dfe4"/>
+<text x="353.0" y="163" font-size="13" fill="#132231" font-weight="500" text-anchor="middle">JSON</text>
+<rect x="394" y="144" width="80" height="28" rx="14" fill="#f1f6f7" stroke="#d3dfe4"/>
+<text x="434.0" y="163" font-size="13" fill="#132231" font-weight="500" text-anchor="middle">VS Code</text>
+<rect x="484" y="144" width="136" height="28" rx="14" fill="#f1f6f7" stroke="#d3dfe4"/>
+<text x="552.0" y="163" font-size="13" fill="#132231" font-weight="500" text-anchor="middle">Ubuntu 26.04 LTS</text>
+<line x1="36" y1="194" x2="824" y2="194" stroke="#d3dfe4"/>
+<text x="36" y="236" font-size="32" fill="#132231" font-weight="700" ><tspan id="repo_data_dots" display="none"></tspan><tspan id="repo_data">3</tspan></text>
+<text x="36" y="258" font-size="13" fill="#566778" font-weight="400" >repositories</text>
+<text x="233" y="236" font-size="32" fill="#132231" font-weight="700" ><tspan id="commit_data_dots" display="none"></tspan><tspan id="commit_data">115</tspan></text>
+<text x="233" y="258" font-size="13" fill="#566778" font-weight="400" >commits</text>
+<text x="430" y="236" font-size="32" fill="#132231" font-weight="700" ><tspan id="star_data_dots" display="none"></tspan><tspan id="star_data">0</tspan></text>
+<text x="430" y="258" font-size="13" fill="#566778" font-weight="400" >stars</text>
+<text x="627" y="236" font-size="32" fill="#132231" font-weight="700" ><tspan id="follower_data_dots" display="none"></tspan><tspan id="follower_data">2</tspan></text>
+<text x="627" y="258" font-size="13" fill="#566778" font-weight="400" >followers</text>
+<text x="36" y="295" font-size="14" fill="#566778" font-weight="400" >Contributed to <tspan id="contrib_data_dots" display="none"></tspan><tspan id="contrib_data">3</tspan> repositories</text>
+<text x="824" y="295" font-size="14" fill="#566778" font-weight="400" text-anchor="end"><tspan id="loc_data_dots" display="none"></tspan><tspan id="loc_data" fill="#132231">24,422</tspan> lines of code (<tspan id="loc_add_dots" display="none"></tspan><tspan id="loc_add" fill="#18794e">41,158</tspan><tspan fill="#18794e">++</tspan>  <tspan id="loc_del_dots" display="none"></tspan><tspan id="loc_del" fill="#c42b2b">16,736</tspan><tspan fill="#c42b2b">--</tspan>)</text>
+<line x1="36" y1="318" x2="824" y2="318" stroke="#d3dfe4"/>
+<text x="36" y="350" font-size="13" fill="#566778" font-weight="400" >Uptime</text>
+<text x="128" y="350" font-size="14" fill="#132231" font-weight="400" ><tspan id="age_data_dots" display="none"></tspan><tspan id="age_data">22 years, 5 months, 29 days</tspan></text>
+<text x="36" y="378" font-size="13" fill="#566778" font-weight="400" >Speaks</text>
+<text x="128" y="378" font-size="14" fill="#132231" font-weight="400" >Português</text>
+<text x="36" y="406" font-size="13" fill="#566778" font-weight="400" >Off code</text>
+<text x="128" y="406" font-size="14" fill="#132231" font-weight="400" >Sports, music, movies</text>
+<text x="450" y="350" font-size="13" fill="#566778" font-weight="400" >Email</text>
+<text x="542" y="350" font-size="14" fill="#132231" font-weight="400" >geocodeprogrammer@gmail.com</text>
+<text x="450" y="378" font-size="13" fill="#566778" font-weight="400" >Site</text>
+<text x="542" y="378" font-size="14" fill="#132231" font-weight="400" >eusougeovani.vercel.app</text>
+<text x="450" y="406" font-size="13" fill="#566778" font-weight="400" >Instagram</text>
+<text x="542" y="406" font-size="14" fill="#132231" font-weight="400" >@geovanikeeper</text>
+<text x="450" y="434" font-size="13" fill="#566778" font-weight="400" >Discord</text>
+<text x="542" y="434" font-size="14" fill="#132231" font-weight="400" >@eusougeovani</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmNzljZTVmOC0yZjllLTRiN2ItYjQxMS0yNDJkZjc1OTRiYTYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPvrgMS89t/gqDKFmFGXYb8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplNTRkZTgyMi1mODI3LTRmZGQtOWY0Zi0zOTliYmM1MWFmZmVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoXrBA/xRZfRns3G3iADlhygAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggOX9uZTnhitLv16298pbbawIhWqRsgxPfIuMmuq+o8pekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaATczXGCYmIvoUP1OQ9Gc3kAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIM1A0dmB95zgxln/6A6OzlFd39uq36RV/gnbxEUl6RMnZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRm1Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmY3OWNlNWY4LTJmOWUtNGI3Yi1iNDExLTI0MmRmNzU5NGJhNi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjA5ZjkyNjJhLTkxZTEtNDI0MS04ZWYyLTBmODVmM2RmM2UwYnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA5f25lOeGK0u/Xrb3ylttrAiFapGyDE98i4ya6r6jyl6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggn8vEgm8tzQdrCsS0hCQaM5uSUqlMEHdyW4soAYnokGCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggRx5E2+b5Rn8C+spGwFU3TUySe4CXel1NhT+7HZ4N/nZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEAnoYBL1aTTm+KDzgw07eAPbNqj9azIjDs4e/yg+TLZo2CR06pXL0bKODRpx4dgCxcorNPqwyIAFAvQa/X42Bs=</c2pa:manifest></metadata></svg>
