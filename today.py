@@ -297,6 +297,9 @@ def stars_counter(data):
     """
     total_stars = 0
     for node in data:
+        if node['node'] is None:  # o token não teve acesso a este repositório
+            print('Aviso: um repositório foi ignorado na contagem de estrelas (verifique as permissões do token).')
+            continue
         total_stars += node['node']['stargazers']['totalCount']
     return total_stars
 
