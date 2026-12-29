@@ -27,16 +27,16 @@
 <rect x="484" y="144" width="136" height="28" rx="14" fill="#172331" stroke="#2a3a4c"/>
 <text x="552.0" y="163" font-size="13" fill="#e8eef5" font-weight="500" text-anchor="middle">Ubuntu 26.04 LTS</text>
 <line x1="36" y1="194" x2="824" y2="194" stroke="#2a3a4c"/>
-<text x="36" y="236" font-size="32" fill="#e8eef5" font-weight="700"><tspan id="repo_data_dots" display="none"> ..... </tspan><tspan id="repo_data">6</tspan></text>
+<text x="36" y="236" font-size="32" fill="#e8eef5" font-weight="700"><tspan id="repo_data_dots" display="none"> ..... </tspan><tspan id="repo_data">7</tspan></text>
 <text x="36" y="258" font-size="13" fill="#93a4b8" font-weight="400">repositories</text>
-<text x="233" y="236" font-size="32" fill="#e8eef5" font-weight="700"><tspan id="commit_data_dots" display="none"> ................. </tspan><tspan id="commit_data">1,029</tspan></text>
+<text x="233" y="236" font-size="32" fill="#e8eef5" font-weight="700"><tspan id="commit_data_dots" display="none"> ................. </tspan><tspan id="commit_data">1,952</tspan></text>
 <text x="233" y="258" font-size="13" fill="#93a4b8" font-weight="400">commits</text>
 <text x="430" y="236" font-size="32" fill="#e8eef5" font-weight="700"><tspan id="star_data_dots" display="none"> ............. </tspan><tspan id="star_data">0</tspan></text>
 <text x="430" y="258" font-size="13" fill="#93a4b8" font-weight="400">stars</text>
 <text x="627" y="236" font-size="32" fill="#e8eef5" font-weight="700"><tspan id="follower_data_dots" display="none"> ......... </tspan><tspan id="follower_data">2</tspan></text>
 <text x="627" y="258" font-size="13" fill="#93a4b8" font-weight="400">followers</text>
-<text x="36" y="295" font-size="14" fill="#93a4b8" font-weight="400">Contributed to <tspan id="contrib_data_dots" display="none"></tspan><tspan id="contrib_data">7</tspan> repositories</text>
-<text x="824" y="295" font-size="14" fill="#93a4b8" font-weight="400" text-anchor="end"><tspan id="loc_data_dots" display="none"> ... </tspan><tspan id="loc_data" fill="#e8eef5">78,132</tspan> lines of code (<tspan id="loc_add_dots" display="none"></tspan><tspan id="loc_add" fill="#4ade80">223,928</tspan><tspan fill="#4ade80">++</tspan>  <tspan id="loc_del_dots" display="none"></tspan><tspan id="loc_del" fill="#f87171">145,796</tspan><tspan fill="#f87171">--</tspan>)</text>
+<text x="36" y="295" font-size="14" fill="#93a4b8" font-weight="400">Contributed to <tspan id="contrib_data_dots" display="none"></tspan><tspan id="contrib_data">8</tspan> repositories</text>
+<text x="824" y="295" font-size="14" fill="#93a4b8" font-weight="400" text-anchor="end"><tspan id="loc_data_dots" display="none">. </tspan><tspan id="loc_data" fill="#e8eef5">102,984</tspan> lines of code (<tspan id="loc_add_dots" display="none"></tspan><tspan id="loc_add" fill="#4ade80">375,077</tspan><tspan fill="#4ade80">++</tspan>  <tspan id="loc_del_dots" display="none"></tspan><tspan id="loc_del" fill="#f87171">272,093</tspan><tspan fill="#f87171">--</tspan>)</text>
 <line x1="36" y1="318" x2="824" y2="318" stroke="#2a3a4c"/>
 <text x="36" y="350" font-size="13" fill="#93a4b8" font-weight="400">Uptime</text>
 <text x="128" y="350" font-size="14" fill="#e8eef5" font-weight="400"><tspan id="age_data_dots" display="none"/><tspan id="age_data">22 years, 5 months, 29 days</tspan></text>
